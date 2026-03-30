@@ -4,17 +4,17 @@ library(ggplot2)
 library(igraph)
 
 ## ----include=FALSE, eval=FALSE------------------------------------------------
-#  rightAlign <- function(txt){
-#      paste0('<div style="text-align: right">', txt, '</div>')
-#  }
-#  now <- Sys.time()
-#  knitr::knit_hooks$set(timeit = function(before, options, envir) {
-#      if (before) {
-#          now <<- Sys.time()
-#      } else {
-#          rightAlign(sprintf("\n_Code execution time: %.3f seconds._\n", Sys.time() - now))
-#      }
-#  })
+# rightAlign <- function(txt){
+#     paste0('<div style="text-align: right">', txt, '</div>')
+# }
+# now <- Sys.time()
+# knitr::knit_hooks$set(timeit = function(before, options, envir) {
+#     if (before) {
+#         now <<- Sys.time()
+#     } else {
+#         rightAlign(sprintf("\n_Code execution time: %.3f seconds._\n", Sys.time() - now))
+#     }
+# })
 
 ## ----include=FALSE------------------------------------------------------------
 knitr::opts_chunk$set(
